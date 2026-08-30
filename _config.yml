@@ -155,7 +155,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - "*.sublime-project"
   - "*.sublime-workspace"
@@ -172,6 +171,7 @@ exclude:
   - config
   - Dockerfile
   - Gemfile
+  - files
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
@@ -182,6 +182,7 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - talkmap
   - vendor
 keep_files:
   - .git

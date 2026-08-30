@@ -22,5 +22,7 @@ Keywords: **Theoretical foundations of Reinforcement Learning (RL)**, **deep RL*
 
 I study the theoretical foundations of reinforcement learning (RL) and sequential decision-making, aiming to develop a fundamental understanding of their mechanisms, bridge theory and practice, and design efficient algorithms that solve industrial problems. I am also interested in applying these insights to emerging domains such as the foundation model, with a focus on topics including reasoning, alignment, efficiency, and optimization.
 
+## Teaching
 
-
+- **Graduate Teaching Assistant**, [COMPSCI 590.7 — Reinforcement Learning](https://courses.cs.duke.edu/compsci590.7/spring26/index.html), Duke University, Spring 2026.
+- **Graduate Teaching Assistant**, COMPSCI 371 — Elements of Machine Learning, Duke University, Fall 2026.

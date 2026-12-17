@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I'm Zechen, a PhD student in Computer Science at Duke University advised by [Ronald Parr](https://users.cs.duke.edu/~parr/). Previously, I was a research fellow in Computer Science at Brown University, working under the guidance of [Amy Greenwald](https://cs.brown.edu/people/faculty/amy/). Before that, I did my Master's degree in Computational Science at EPFL & USI in Switzerland, where I conducted research under the guidance of [Volkan Cevher](https://people.epfl.ch/volkan.cevher?lang=en). Prior to graduate school, I worked as a quantitative trader.
+Hi! I'm Zechen, a PhD student in Computer Science at Duke University advised by [Ronald Parr](https://users.cs.duke.edu/~parr/). Previously, I was a research fellow in Computer Science at Brown University, working under the guidance of [Amy Greenwald](https://cs.brown.edu/people/faculty/amy/). Before that, I earned my master’s degree in Computational Science at EPFL and USI in Switzerland. At EPFL, I was advised by [Volkan Cevher](https://people.epfl.ch/volkan.cevher?lang=en) and worked closely with [Luca Viano](https://sites.google.com/view/lucaviano/home-page). Prior to graduate school, I worked as a quantitative trader.
 
 ## News
 - **Oct, 2026:** I was recognized as a **Top Main Reviewer** at NeurIPS 2026 (top 8% of reviewers).

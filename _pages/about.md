@@ -24,6 +24,4 @@ Keywords: **Theoretical foundations of Reinforcement Learning (RL)**, **deep RL*
 
 I study the theoretical foundations of reinforcement learning (RL) and sequential decision-making, aiming to develop a fundamental understanding of their mechanisms, bridge theory and practice, and design efficient algorithms that solve industrial problems. I am also interested in applying these insights to emerging domains such as the foundation model, with a focus on topics including reasoning, alignment, efficiency, and optimization.
 
-## Teaching & Service
-
-See my [teaching experience and academic service]({{ '/teaching/' | relative_url }}).
+{% include teaching-service.html %}
